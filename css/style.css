@@ -406,6 +406,8 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .service-card .card-link {
   display: inline-flex; align-items: center; gap: 6px;
   font-weight: 700; font-size: 0.88rem; color: var(--forest);
+  min-height: 44px;
+  margin-block: -10px;
 }
 .service-card .card-link svg { width: 16px; height: 16px; transition: transform .18s ease; }
 .service-card .card-link:hover svg { transform: translateX(3px); }
@@ -638,7 +640,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 }
 .contact-list h3 { font-size: 0.98rem; margin-bottom: 4px; }
 .contact-list p, .contact-list a { color: var(--ink-soft); font-size: 0.96rem; }
-.contact-list a.phone-link { display: block; font-weight: 700; color: var(--forest-dark); }
+.contact-list a.phone-link { display: inline-block; font-weight: 700; color: var(--forest-dark); padding-block: 8px; margin-block: -8px; }
 .contact-actions { display: flex; flex-wrap: wrap; gap: 12px; }
 
 .map-frame {
@@ -671,6 +673,7 @@ a:focus-visible, button:focus-visible, input:focus-visible, textarea:focus-visib
 .footer-col h4 { color: var(--white); font-size: 0.92rem; letter-spacing: .04em; text-transform: uppercase; margin-bottom: 16px; }
 .footer-col ul { display: flex; flex-direction: column; gap: 10px; }
 .footer-col a, .footer-col p { font-size: 0.94rem; color: rgba(248,244,233,.75); }
+.footer-col a { display: inline-block; padding-block: 8px; margin-block: -8px; }
 .footer-col a:hover { color: var(--daisy); }
 .footer-tagline { max-width: 32ch; font-size: 0.94rem; margin-bottom: 4px; }
 .footer-bottom {
